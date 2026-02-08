@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="UltimateRestHistory">
+    <items>
+      <historyItem>
+        <option name="timestamp" value="1770217144018" />
+        <request url="http://localhost:8086/v1/accounts/1/properties/2" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1770217138407" />
+        <request url="http://localhost:8080/v1/accounts/1/properties/2" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1770217122569" />
+        <request url="http://localhost:8086/v1/accounts" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1770217117745" />
+        <request method="POST" url="http://localhost:8086/v1/accounts/1/properties">
+          <bodyContent>{
+  &quot;name&quot; : &quot;currency&quot;,
+  &quot;value&quot; : &quot;INR&quot;
+}</bodyContent>
+        </request>
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1770217023761" />
+        <request url="http://localhost:8086/v1/accounts/1" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1770217018715" />
+        <request method="POST" url="http://localhost:8086/v1/accounts/1/properties">
+          <bodyContent>{
+  &quot;name&quot; : &quot;countryCode&quot;,
+  &quot;value&quot; : &quot;IN&quot;
+}</bodyContent>
+        </request>
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1770217013158" />
+        <request method="POST" url="http://localhost:8080/v1/accounts/1/properties">
+          <bodyContent>{
+  &quot;name&quot; : &quot;countryCode&quot;,
+  &quot;value&quot; : &quot;IN&quot;
+}</bodyContent>
+        </request>
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1770216970062" />
+        <request url="http://localhost:8086/v1/accounts/1/properties" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1770216952424" />
+        <request url="http://localhost:8086/v1/accounts" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1770216948534" />
+        <request url="http://localhost:8086/v1/accounts/1" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1770216942782" />
+        <request method="PATCH" url="http://localhost:8086/v1/accounts/1">
+          <bodyContent>{
+  &quot;businessName&quot; : &quot;Sangeethkumar After26&quot;
+}</bodyContent>
+        </request>
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1770216935273" />
+        <request method="PATCH" url="http://localhost:8080/v1/accounts/1">
+          <bodyContent>{
+  &quot;businessName&quot; : &quot;Sangeethkumar After26&quot;
+}</bodyContent>
+        </request>
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1770216816185" />
+        <request url="http://localhost:8086/v1/accounts/1" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1770216789455" />
+        <request url="http://localhost:8086/v1/accounts" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1770216779849" />
+        <request url="http://localhost:8080/v1/accounts" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1770216768100" />
+        <request url="http://localhost:8080/v1/accounts" />
+      </historyItem>
+      <historyItem>
+        <option name="timestamp" value="1770216506349" />
+        <request url="http://localhost:8080/v1/accounts" />
+      </historyItem>
+    </items>
+  </component>
+</project>

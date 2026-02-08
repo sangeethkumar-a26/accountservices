@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="UltimateRestApiCache">
+    <cachedApis>
+      <api method="GET" url="/v1/accounts/{id}" className="com.ska26.accountservices.web.AccountsController" methodName="getAccountById" moduleName="accountservices">
+        <params>
+          <param name="id" value="1" type="PATH" dataType="Long" />
+        </params>
+      </api>
+      <api method="GET" url="/v1/accounts" className="com.ska26.accountservices.web.AccountsController" methodName="getAllAccounts" moduleName="accountservices" />
+      <api method="POST" url="/v1/accounts" className="com.ska26.accountservices.web.AccountsController" methodName="createAccount" moduleName="accountservices">
+        <params>
+          <param name="body" value="{&#13;&#10;  &quot;accountId&quot; : 0,&#13;&#10;  &quot;accountName&quot; : &quot;&quot;,&#13;&#10;  &quot;businessName&quot; : &quot;&quot;,&#13;&#10;  &quot;email&quot; : &quot;&quot;,&#13;&#10;  &quot;accountType&quot; : &quot;&quot;,&#13;&#10;  &quot;status&quot; : &quot;&quot;,&#13;&#10;  &quot;createdAt&quot; : &quot;2025-01-01 12:00:00&quot;,&#13;&#10;  &quot;updatedAt&quot; : &quot;2025-01-01 12:00:00&quot;,&#13;&#10;  &quot;properties&quot; : [ {&#13;&#10;    &quot;propertyId&quot; : 0,&#13;&#10;    &quot;name&quot; : &quot;&quot;,&#13;&#10;    &quot;value&quot; : &quot;&quot;&#13;&#10;  } ]&#13;&#10;}" type="BODY" dataType="Accounts" />
+        </params>
+      </api>
+      <api method="DELETE" url="/v1/accounts/{id}" className="com.ska26.accountservices.web.AccountsController" methodName="deleteAccount" moduleName="accountservices">
+        <params>
+          <param name="id" value="1" type="PATH" dataType="Long" />
+        </params>
+      </api>
+      <api method="PATCH" url="/v1/accounts/{id}" className="com.ska26.accountservices.web.AccountsController" methodName="patchAccount" moduleName="accountservices">
+        <params>
+          <param name="id" value="1" type="PATH" dataType="Long" />
+          <param name="body" value="{&#13;&#10;  &quot;accountId&quot; : 0,&#13;&#10;  &quot;accountName&quot; : &quot;&quot;,&#13;&#10;  &quot;businessName&quot; : &quot;&quot;,&#13;&#10;  &quot;email&quot; : &quot;&quot;,&#13;&#10;  &quot;accountType&quot; : &quot;&quot;,&#13;&#10;  &quot;status&quot; : &quot;&quot;,&#13;&#10;  &quot;createdAt&quot; : &quot;2025-01-01 12:00:00&quot;,&#13;&#10;  &quot;updatedAt&quot; : &quot;2025-01-01 12:00:00&quot;,&#13;&#10;  &quot;properties&quot; : [ {&#13;&#10;    &quot;propertyId&quot; : 0,&#13;&#10;    &quot;name&quot; : &quot;&quot;,&#13;&#10;    &quot;value&quot; : &quot;&quot;&#13;&#10;  } ]&#13;&#10;}" type="BODY" dataType="Accounts" />
+        </params>
+      </api>
+      <api method="GET" url="/v1/accounts/{accountId}/properties" className="com.ska26.accountservices.web.AccountsPropertiesController" methodName="getAllProperties" moduleName="accountservices">
+        <params>
+          <param name="accountId" value="1" type="PATH" dataType="Long" />
+        </params>
+      </api>
+      <api method="GET" url="/v1/accounts/{accountId}/properties/{propertyId}" className="com.ska26.accountservices.web.AccountsPropertiesController" methodName="getPropertyById" moduleName="accountservices">
+        <params>
+          <param name="accountId" value="1" type="PATH" dataType="Long" />
+          <param name="propertyId" value="1" type="PATH" dataType="Long" />
+        </params>
+      </api>
+      <api method="POST" url="/v1/accounts/{accountId}/properties" className="com.ska26.accountservices.web.AccountsPropertiesController" methodName="createProperty" moduleName="accountservices">
+        <params>
+          <param name="accountId" value="1" type="PATH" dataType="Long" />
+          <param name="body" value="{&#13;&#10;  &quot;propertyId&quot; : 0,&#13;&#10;  &quot;name&quot; : &quot;&quot;,&#13;&#10;  &quot;value&quot; : &quot;&quot;&#13;&#10;}" type="BODY" dataType="AccountsProperties" />
+        </params>
+      </api>
+      <api method="PATCH" url="/v1/accounts/{accountId}/properties/{propertyId}" className="com.ska26.accountservices.web.AccountsPropertiesController" methodName="patchProperty" moduleName="accountservices">
+        <params>
+          <param name="accountId" value="1" type="PATH" dataType="Long" />
+          <param name="propertyId" value="1" type="PATH" dataType="Long" />
+          <param name="body" value="{&#13;&#10;  &quot;propertyId&quot; : 0,&#13;&#10;  &quot;name&quot; : &quot;&quot;,&#13;&#10;  &quot;value&quot; : &quot;&quot;&#13;&#10;}" type="BODY" dataType="AccountsProperties" />
+        </params>
+      </api>
+      <api method="DELETE" url="/v1/accounts/{accountId}/properties/{propertyId}" className="com.ska26.accountservices.web.AccountsPropertiesController" methodName="deleteProperty" moduleName="accountservices">
+        <params>
+          <param name="accountId" value="1" type="PATH" dataType="Long" />
+          <param name="propertyId" value="1" type="PATH" dataType="Long" />
+        </params>
+      </api>
+    </cachedApis>
+  </component>
+</project>
